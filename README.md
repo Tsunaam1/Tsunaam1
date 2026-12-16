@@ -1,50 +1,50 @@
-<br clear="both">
+<h1 data-importer="text" align="left">Hello!👋</h1>
 
 ###
 
-<h1 align="left">Hello! 👋</h1>
+<p data-importer="text" align="left">I'm Tunki and I'm from the Czech Republic</p>
 
 ###
 
-<p align="left">I'm Tunki and I'm from the Czech Republic</p>
+<h2 data-importer="text" align="left">About me</h2>
 
 ###
 
-<h2 align="left">About me</h2>
+<p data-importer="text" align="left">🔭 I'm currently working on <i>nothing</i><br><br>👾 My hobbies are: Music Production, Programming (sometimes) and Sleeping</p>
 
 ###
 
-🔭 I'm currently working on <i>nothing</i>
+<h2 data-importer="text" align="left">I know the basics of:</h2>
 
 ###
 
-<p align="left">👾 My hobbies are: Music Production, Programming (sometimes) and Sleeping</p>
-
-###
-
-<h2 align="left">I know the basics of:</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-  <img width="20" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5 logo"  />
-  <img width="20" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3 logo"  />
-  <img width="20" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
 
 ###
 
-<img src="https://raw.githubusercontent.com/Tsunaam1/Tsunaam1/output/snake.svg" alt="Snake animation" />
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tsunaam1/tsunaam1/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tsunaam1/tsunaam1/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/tsunaam1/tsunaam1/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+</picture>
 
 ###
 
-<div align="center">
-  <a href="https://www.instagram.com/tsunaami42069/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="42" height="30" alt="instagram logo"  />
+<div data-importer="socials" align="center">
+  <a href="https://www.instagram.com/tunkii808/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
   </a>
 </div>
 
